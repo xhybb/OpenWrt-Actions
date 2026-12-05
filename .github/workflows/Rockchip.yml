@@ -6,8 +6,8 @@ on:
     types:
       - completed
 env:
-  REPO_URL: https://github.com/immortalwrt/immortalwrt
-  REPO_BRANCH: master
+  REPO_URL: https://github.com/xhybb/immortal
+  REPO_BRANCH: my-openwrt24.10
   CONFIG_FILE: config/Rockchip.config
   DIY_SCRIPT: scripts/diy.sh
   CACHE_TOOLCHAIN: true
